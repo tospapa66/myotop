@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สินค้า OTOP</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { background: #f7f7fb; }
+    .otop-card { border: 0; border-radius: 1rem; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+    .otop-card img { width: 100%; height: 240px; object-fit: cover; transition: transform .5s ease; }
+    .otop-card:hover img { transform: scale(1.05); }
+    .price { font-weight: 700; }
+  </style>
+</head>
+<body>
+
+<div class="container py-5">
+  <h2 class="mb-4 text-center">สินค้า OTOP แนะนำ</h2>
+  <div class="row g-4">
+
+    <!-- Card 1 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card otop-card h-100">
+        <img src="images/otop1.jpg" 
+             alt="แคบหมูอบสมุนไพร" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">แคบหมูอบสมุนไพร</h5>
+          <p class="price">฿89</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal1">รายละเอียด</button>
+          <a href="#" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card otop-card h-100">
+        <img src="images/otop2.jpg" 
+             alt="ผ้าฝ้ายทอมือคราม" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">ผ้าฝ้ายทอมือคราม</h5>
+          <p class="price">฿690</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal2">รายละเอียด</button>
+          <a href="#" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card otop-card h-100">
+        <img src="images/otop3.jpg" 
+             alt="ตะกร้าสานลายไทย" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">ตะกร้าสานลายไทย</h5>
+          <p class="price">฿159</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal3">รายละเอียด</button>
+          <a href="#" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card otop-card h-100">
+        <img src="images/otop4.jpg" 
+             alt="กะปิคุณแม่กุ้ง" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">กะปิคุณแม่กุ้ง</h5>
+          <p class="price">฿8999</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal4">รายละเอียด</button>
+          <a href="#" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card otop-card h-100">
+        <img src="images/otop5.jpg" 
+             alt="ผ้าขาวม้า" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">ผ้าขาวม้า</h5>
+          <p class="price">฿1</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal5">รายละเอียด</button>
+          <a href="#" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card otop-card h-100">
+        <img src="images/otop6.jpg" 
+             alt="แยมสัประรด" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">แยมสัประรด</h5>
+          <p class="price">฿100000</p>
+          <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modal6">รายละเอียด</button>
+          <a href="#" class="btn btn-dark btn-sm">สั่งซื้อ</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Modal 1 -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">แคบหมูอบสมุนไพร</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/otop1.jpg" class="img-fluid mb-3" alt="">
+        <p>แคบหมูกรอบปรุงรสสมุนไพร หอม อร่อย ไม่อมน้ำมัน ใช้วัตถุดิบจากหมูเลี้ยงปลอดสาร และสมุนไพรพื้นบ้านแท้ เหมาะเป็นของฝากหรือทานเล่น</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">ผ้าฝ้ายทอมือคราม</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/otop2.jpg" class="img-fluid mb-3" alt="">
+        <p>ผ้าฝ้ายทอมือย้อมครามธรรมชาติ ใช้เทคนิคการย้อมแบบดั้งเดิม ทำให้ได้ลวดลายและสีครามที่เป็นเอกลักษณ์ เนื้อผ้านุ่ม เหมาะสำหรับตัดเสื้อผ้าหรือทำของใช้</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="modal3" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">ตะกร้าสานลายไทย</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/otop3.jpg" class="img-fluid mb-3" alt="">
+        <p>ตะกร้าสานด้วยมือจากวัสดุธรรมชาติ แข็งแรง ทนทาน มีลวดลายไทยสวยงาม เหมาะสำหรับใส่ของ หรือตกแต่งบ้านให้มีบรรยากาศแบบพื้นบ้าน</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal 4 -->
+<div class="modal fade" id="modal4" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">กะปิคุณแม่กุ้ง</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/otop4.jpg" class="img-fluid mb-3" alt="">
+        <p>กะปิคุณแม่กุ้ง ผลิตจากกุ้งสดคุณภาพดี นำมาผสมกับเครื่องแกงและสมุนไพรไทย ปรุงรสอย่างพิถีพิถัน หอม อร่อย ใช้เป็นส่วนประกอบในการทำอาหารได้หลากหลาย</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal 5 -->
+<div class="modal fade" id="modal5" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">ผ้าขาวม้า</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/otop5.jpg" class="img-fluid mb-3" alt="">
+        <p>ผ้าขาวม้า ผลิตจากผ้าฝ้ายคุณภาพดี ทอด้วยมืออย่างประณีต มีลวดลายและสีสันที่เป็นเอกลักษณ์ เหมาะสำหรับใช้เป็นผ้าคลุมหรือของฝาก</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Modal 6 -->
+<div class="modal fade" id="modal6" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">แยมสับปะรด</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/otop6.jpg" class="img-fluid mb-3" alt="">
+        <p>แยมอร่อย ทำจากสับปะรดสดคุณภาพดี รสชาติหวานอมเปรี้ยว กลิ่นหอม ใช้เป็นทาขนมปังหรือทำขนมต่างๆ</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
